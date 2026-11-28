@@ -34,6 +34,8 @@ const esg = {
   },
   accessData: "Zugang zu den Daten:",
   login: "Anmelden / Registrieren",
+  accessNote:
+    "Alle 149.000 Unternehmensprofile können Sie nach der Registrierung kostenlos ansehen. Durch die Registrierung können wir Beiträge prüfen, bevor sie veröffentlicht werden.",
   fetchError:
     "Beim Abrufen der Informationen ist ein Fehler aufgetreten. Falls das Problem bestehen bleibt, kontaktieren Sie uns bitte.",
 };

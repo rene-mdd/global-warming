@@ -11,7 +11,7 @@ const esg = {
   heading: "Companies ESG data",
   iconAlt: "statistic",
   intro:
-    "Find information on companies' environmental, social and governance (ESG) impact.",
+    "Find information on companies' environmental, social and governance (ESG) impact. The table shows six example companies from our pilot. Currently, the scores cover environmental topics.",
   table: {
     ariaLabel: "collapsible table",
     expandRow: "expand row",
@@ -31,6 +31,8 @@ const esg = {
   },
   accessData: "Access data:",
   login: "Login / Register",
+  accessNote:
+    "All 149,000 company profiles are free to view after registration. Registration lets us review contributions before they are published.",
   fetchError:
     "There was an error trying to fetch the information. If the problem persist, please contact us.",
 };
