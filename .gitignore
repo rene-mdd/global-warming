@@ -40,3 +40,5 @@ LEGITIMATE-INTERESTS-ASSESSMENT.md
 
 # Internal legal documents (lawyer redlines) - never commit
 /legal-documents/
+
+!.env.example
