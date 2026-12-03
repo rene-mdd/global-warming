@@ -156,7 +156,7 @@ function News(props) {
                   </a>
                   <CardContent sx={{ overflowY: "hidden" }}>
                     <Typography
-                      component="p"
+                      component="div"
                       color="black"
                       className="card-content-child"
                     >
@@ -239,7 +239,7 @@ function News(props) {
                   </a>
                   <CardContent sx={{ overflowY: "hidden" }}>
                     <Typography
-                      component="p"
+                      component="div"
                       color="black"
                       className="card-content-child"
                     >

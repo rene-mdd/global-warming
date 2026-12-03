@@ -234,7 +234,7 @@ function SemanticDeforestation(props) {
                   </a>
                   <CardContent sx={{ overflowY: "hidden" }}>
                     <Typography
-                      component="p"
+                      component="div"
                       color="black"
                       className="card-content-child"
                     >
@@ -317,7 +317,7 @@ function SemanticDeforestation(props) {
                   </a>
                   <CardContent sx={{ overflow: "hidden" }}>
                     <Typography
-                      component="p"
+                      component="div"
                       color="black"
                       className="card-content-child"
                     >

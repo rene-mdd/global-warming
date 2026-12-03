@@ -291,7 +291,9 @@ StatusTooltip.defaultProps = { active: false, payload: [], label: null };
 
 /* ============================================================ dashboard */
 
-export default function TrafficDashboard() {
+// defaultRange is a TIME_RANGES key; /logs keeps "24h" and the public
+// /traffic page opens on "7d".
+export default function TrafficDashboard({ defaultRange }) {
   const t = useT().traffic;
   const locale = useLocale();
   const fmt = useFormatLocale();
@@ -311,7 +313,7 @@ export default function TrafficDashboard() {
     [isDark],
   );
 
-  const [rangeKey, setRangeKey] = useState("24h");
+  const [rangeKey, setRangeKey] = useState(defaultRange);
   const [autoRefresh, setAutoRefresh] = useState(true);
   const [nonce, setNonce] = useState(0);
 
@@ -1154,3 +1156,9 @@ export default function TrafficDashboard() {
     </div>
   );
 }
+
+TrafficDashboard.propTypes = {
+  defaultRange: PropTypes.oneOf(TIME_RANGES.map((r) => r.key)),
+};
+
+TrafficDashboard.defaultProps = { defaultRange: "24h" };

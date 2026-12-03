@@ -36,7 +36,7 @@ function Traffic() {
         justifyContent="center"
         className="landing-page-about"
       >
-        <TrafficDashboard />
+        <TrafficDashboard defaultRange="7d" />
       </Grid>
       <ThemeProvider theme={theme}>
         <Footer classNameProp="about-footer" />
